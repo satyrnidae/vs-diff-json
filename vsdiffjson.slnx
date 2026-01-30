@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="vsdiffjson/vsdiffjson/vsdiffjson.csproj" />
+  <Project Path="vsdiffjson/ZZCakeBuild/CakeBuild.csproj" />
+</Solution>

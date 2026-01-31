@@ -1,0 +1,3 @@
+[submodule "Diffs"]
+	path = Diffs
+	url = https://github.com/spkl/Diffs.git
